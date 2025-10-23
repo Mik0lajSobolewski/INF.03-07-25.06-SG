@@ -1,0 +1,15 @@
+* {
+    font-family: sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.blok_glowny {
+    display: flex;
+}
+nav footer {
+    background-color: #00838F;
+    color: #B2DFDB;
+    padding: 10px;
+}
+

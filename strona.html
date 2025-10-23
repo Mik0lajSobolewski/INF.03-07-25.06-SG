@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Biuro turystyczne”</title>
+</head>
+<body>
+    <nav>
+        <a href="wczasy.html">Wczasy</a>
+        <a href="wycieczki.html">Wycieczki</a>
+        <a href="allinclusive.html">All inclusive</a>
+    </nav>
+    <div class="blok_glowny">
+        <main>
+            <aside>
+                <h3>Twój cel wyprawy</h3>
+                <p>Miejsce wycieczki</p>
+                Wybierz miejsce:
+                    <select id="miejsce" name="miejsce">
+                        <option>Brno</option>
+                        <option>Praga</option>
+                        <option>Wiedeń</option>
+                    </select>
+                
+                Ile dorosłych?<br>
+                <input id="dorosli" name="dorosli" type="number"><br>
+                Ile dzieci?<br>
+                <input id="dzieci" name="dzieci" type="number"><br>
+                Termin<br>
+                <input id="termin" name="termin" type="date"><br>
+                <button>Symulacja ceny</button>
+                <h4>Koszt wycieczki</h4>
+            </aside>
+            <section id="wycieczki">
+                <h3>Wycieczki</h3>
+                <section>
+                    <h3>Malbork</h3>
+                    <h4>2000.00</h4>
+                </section>
+                <section>
+                    <h3>Gdańsk</h3>
+                    <h4>2100.00</h4>
+                </section>
+                <section>
+                    <h3>Gdynia</h3>
+                    <h4>3250.00</h4>
+                </section>
+                <section>
+                    <h3>Rrzym</h3>
+                    <h4>5000.00</h4>
+                </section>
+            </section>
+        </main>
+    </div>
+    <footer>
+        <p>Autor: Mikołaj Sobolewski</p>
+    </footer>
+</body>
+</html>
