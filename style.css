@@ -1,15 +1,64 @@
 * {
     font-family: sans-serif;
-    padding: 0;
-    margin: 0;
     box-sizing: border-box;
 }
-.blok_glowny {
+main {
     display: flex;
 }
-nav footer {
+nav {
     background-color: #00838F;
     color: #B2DFDB;
     padding: 10px;
+    text-align: center;
 }
+a {
+    text-decoration: none;
+    color: white;
+}
+footer {
+    background-color: #00838F;
+    color: #B2DFDB;
+    padding: 10px;
+    text-align: center;
+}
+#wycieczki {
+    width: 50%;
+    height: 600px;
+    overflow: auto;
+    text-align: center;
+}
+aside {
+    background-color: #B2DFDB;
+    width: 50%;
+    height: 600px;
+    text-align: center;
+}
+.bloki {
+    background-color: rgba(0,131,143,0.7);
+    height: 150px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 100px;
+    margin-right: 100px;
+    border-radius: 30px;
+    display: flex;
+}
+img {
+    border-radius: 30px;
+}
+.text {
+    width: 50%;
+}
+.zdjecie {
+    width: 50%;
+    padding: 6px;
+    text-align: left;
+}
+.bloki:hover {
+    background-color: rgba(0,131,143,1);
+}
+aside h4 {
+    padding: 20px;
+}
+
 
